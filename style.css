@@ -1,6 +1,6 @@
 nav h2
 {
-    color:black;
+    color:white;
     font-size:20px;
     font-weight:bold;
 
@@ -17,7 +17,7 @@ nav{
 }
 header{
     padding:25px;
-    background-color:white;
+    background-color:black;
 }
 nav ul{
     list-style: none;
@@ -26,13 +26,13 @@ nav ul{
 }
 
 nav ul li a{
-    color:black;
+    color:white;
     text-decoration: none;
     transition: 0.3s;
 }
 body{
-    background-color:white;
-    color:black;
+    background-color:black;
+    color:white;
 }
 
 nav ul li a:hover{
@@ -43,7 +43,6 @@ nav ul li a:hover{
     display:flex;
     justify-content:center;
     align-items:right;
-    float:right;
 
 }
 
@@ -54,21 +53,21 @@ nav ul li a:hover{
 
 #about h1{
     font-size: 50px;
-    color: black;
+    color: white;
     margin-bottom: 20px;
     font-weight: bold;
 }
 
 #about h2{
     font-size: 30px;
-    color: black;
+    color: white;
     margin-bottom: 20px;
 }
 
 
 #about p{
     font-size: 20px;
-    color: black;
+    color: white;
     line-height: 1.5;
     max-width: 800px;
     margin: 0 auto 20px;
